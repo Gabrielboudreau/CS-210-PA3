@@ -1,1 +1,31 @@
-PERSON Me Replace this file with YOUR network. See Section 10 of the assignment.
+PERSON Luke Farm boy turned into a master jedi
+PERSON Leia Princess and rebel leader orchestrating the galaxys biggest takeover
+PERSON Han Smuggler and pilot, frozen for eternity
+PERSON Chewie Co-pilot with a roar like no other
+PERSON Aang the master of the 4 elements, and the world's last hope
+PERSON Katara mentor and child who glues together the gang
+PERSON Sokka secret genuis and a bit of a clutz
+PERSON Toph Blind with the best sight you could ever ask for
+PERSON David Street kid with a military implant and a lot of ambition
+PERSON Lucy Netrunner who dreams of the moon
+PERSON Maine Crew leader who doesn't know when to stop
+PERSON Gon a bit too crazy in a way that works
+PERSON Killua Assassin boy who wants to be happy
+PERSON Kurapika The avenger who will sacrficice anything
+PERSON Leorio Older than he looks and greedy to boot
+
+FRIENDS Luke Leia
+FRIENDS Luke Han
+FRIENDS Leia Han
+FRIENDS Han Chewie
+FRIENDS Aang Katara
+FRIENDS Aang Sokka
+FRIENDS Katara Sokka
+FRIENDS Aang Toph
+FRIENDS Katara Toph
+FRIENDS Han Sokka
+FRIENDS David Lucy
+FRIENDS David Maine
+FRIENDS Gon Killua
+FRIENDS Gon Kurapika
+FRIENDS Gon Leorio
